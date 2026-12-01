@@ -20,19 +20,14 @@ type ProjectTranslation = {
 
 const translations: Record<string, ProjectTranslation> = {
   "juicy-couture-racer-worldwide": {
-    summary: "Ten contestants from a London casting call compete to become the face of the Juicy Couture × Racer Worldwide collection.",
+    summary: "The London episode of Makeover Show, released for the collection launch.",
     contribution: "VFX for the episode and teaser.",
     metrics: [
       { label: "Format", value: "Makeover Show #2" },
       { label: "Episode runtime", value: "28:12" },
       { label: "Location", value: "London" }
     ],
-    heroAlt: "Makeover Show #2 — Juicy Couture × Racer Worldwide full episode",
-    galleryAlts: [
-      "Pink plane over London in the opening shot",
-      "Contestants at the London casting",
-      "Closing graphics featuring accessories from the collaboration"
-    ]
+    heroAlt: "Makeover Show #2 — Juicy Couture × Racer Worldwide full episode"
   },
   "gorilla-glue-lil-nakur-waka-flocka-flame-mas": {
     summary: "A music video by Dima Melroz. Moscow · Atlanta · Saint Petersburg.",
@@ -41,8 +36,7 @@ const translations: Record<string, ProjectTranslation> = {
       { label: "Format", value: "Music video" },
       { label: "Runtime", value: "2:28" }
     ],
-    heroAlt: "M.A.S. official music video",
-    galleryAlts: ["The artists in a tilted interior shot", "The artists by a gold car in a courtyard"]
+    heroAlt: "M.A.S. official music video"
   },
   "aarne-villian-pretendent-na-ubiystvo": {
     summary: "A music video by creatorforeal and ЯRCHE, shot on iPhone.",
@@ -51,8 +45,7 @@ const translations: Record<string, ProjectTranslation> = {
       { label: "Format", value: "Music video" },
       { label: "Runtime", value: "1:59" }
     ],
-    heroAlt: "Aarne and VILLIAN official music video",
-    galleryAlts: ["White corridor with a red carpet", "A burning car at night"]
+    heroAlt: "Aarne and VILLIAN official music video"
   },
   "iceman-teaser-drake-concept-work": {
     title: "ICEMAN TEASER for DRAKE (CONCEPT WORK)",

@@ -4,7 +4,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "juicy-couture-racer-worldwide",
     title: "Juicy Couture × Racer Worldwide",
-    summary: "Десять участниц лондонского кастинга борются за право стать лицом коллекции Juicy Couture × Racer Worldwide.",
+    summary: "Лондонский выпуск Makeover Show #2 к запуску совместной коллекции.",
     year: "2026",
     tags: ["VFX"],
     roles: ["VFX Artist"],
@@ -25,11 +25,7 @@ export const projects: ProjectItem[] = [
       src: "/previews/juicy-racer-london.mp4",
       alt: "Превью тизера Juicy Couture × Racer Worldwide"
     },
-    gallery: [
-      { type: "image", src: "/projects/juicy-racer-london.jpg", alt: "Розовый самолёт над Лондоном в открывающем кадре" },
-      { type: "image", src: "/projects/juicy-racer-casting.jpg", alt: "Участницы лондонского кастинга" },
-      { type: "image", src: "/projects/juicy-racer-graphics.jpg", alt: "Финальная графика с аксессуарами коллаборации" }
-    ],
+    gallery: [],
     contribution: "VFX для выпуска и тизера.",
     metrics: [
       { label: "Формат", value: "Makeover Show #2" },
@@ -67,10 +63,7 @@ export const projects: ProjectItem[] = [
       src: "/previews/gorilla-glue-lil-nakur-waka-flocka-flame-mas.mp4",
       alt: "Превью клипа M.A.S."
     },
-    gallery: [
-      { type: "image", src: "/projects/mas-interior.jpg", alt: "Артисты в кадре с наклонённой камерой" },
-      { type: "image", src: "/projects/mas-street.jpg", alt: "Артисты у золотистого автомобиля во дворе" }
-    ],
+    gallery: [],
     contribution: "CG generalist в команде постпродакшна.",
     metrics: [
       { label: "Формат", value: "Музыкальный клип" },
@@ -111,15 +104,18 @@ export const projects: ProjectItem[] = [
       poster: "/projects/pretendent-cover.jpg",
       alt: "Официальный клип «Претендент На Убийство»"
     },
+    breakdown: {
+      src: "/projects/pretendent-vfx-breakdown.mp4",
+      poster: "/projects/pretendent-vfx-breakdown.jpg",
+      duration: "0:57",
+      sourceUrl: "https://t.me/nfkvisualarchive/515"
+    },
     previewVideo: {
       type: "video",
       src: "/previews/aarne-villian-pretendent-na-ubiystvo.mp4",
       alt: "Превью клипа «Претендент На Убийство»"
     },
-    gallery: [
-      { type: "image", src: "/projects/pretendent-corridor.jpg", alt: "Белый коридор с красной дорожкой" },
-      { type: "image", src: "/projects/pretendent-night.jpg", alt: "Ночная сцена с горящим автомобилем" }
-    ],
+    gallery: [],
     contribution: "Клинап, композитинг и работа над AI-шотами.",
     metrics: [
       { label: "Формат", value: "Музыкальный клип" },

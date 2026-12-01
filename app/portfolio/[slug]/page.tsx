@@ -118,7 +118,7 @@ export default function ProjectCasePage({
   const related = getRelatedProjects(project.related).slice(0, 3);
 
   return (
-    <main className="case-page">
+    <main className={project.contribution ? "case-page case-page--compact" : "case-page"}>
       <section>
         <SectionHeader
           as="h1"

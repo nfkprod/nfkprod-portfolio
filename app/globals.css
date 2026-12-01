@@ -89,6 +89,9 @@ video {
   max-width: 1760px;
   margin-inline: auto;
 }
+#main-content > .case-page.case-page--compact {
+  max-width: calc(1160px + var(--gutter) + var(--gutter));
+}
 
 /* The header follows the film and gallery backgrounds. */
 .site-nav {
@@ -1350,6 +1353,9 @@ form [role="status"] {
 .case-page .page-heading :is(h1, h2) {
   font-size: clamp(30px, 4.5vw, 66px);
 }
+.case-page--compact .page-heading {
+  max-width: none;
+}
 .case-metadata {
   margin-top: 30px;
 }
@@ -1376,7 +1382,8 @@ form [role="status"] {
   gap: 8px 24px;
   margin-bottom: 20px;
 }
-.case-media-links a {
+.case-media-links a,
+.case-extra-video-heading a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -1384,11 +1391,12 @@ form [role="status"] {
   font-size: 13px;
   text-underline-offset: 4px;
 }
-.case-media-links a:hover {
+.case-media-links a:hover,
+.case-extra-video-heading a:hover {
   text-decoration: underline;
 }
 .case-media-links span,
-.case-teaser h2 span {
+.case-extra-video-heading h2 span {
   color: var(--text-muted);
   font-size: 12px;
 }
@@ -1397,7 +1405,6 @@ form [role="status"] {
   grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
   align-items: start;
   gap: 18px clamp(32px, 7vw, 100px);
-  max-width: 1040px;
   border-top: 1px solid var(--line);
   padding-top: 20px;
 }
@@ -1419,21 +1426,23 @@ form [role="status"] {
   border-top: 0;
   padding-top: 0;
 }
-.case-teaser,
-.case-credits {
-  max-width: 1040px;
-}
-.case-teaser {
+.case-extra-video {
   margin-bottom: clamp(30px, 5vw, 64px);
-  scroll-margin-top: 90px;
 }
-.case-teaser h2 {
+.case-extra-video-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-bottom: 14px;
+}
+.case-extra-video-heading h2 {
   display: flex;
   align-items: baseline;
   gap: 10px;
-  margin-bottom: 14px;
 }
-.case-teaser video {
+.case-extra-video video {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;

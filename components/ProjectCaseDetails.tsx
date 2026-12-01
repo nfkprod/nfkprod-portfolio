@@ -36,20 +36,26 @@ export default function ProjectCaseDetails({
   locale,
 }: ProjectCaseDetailsProps) {
   const ru = locale === "ru";
-  const { contribution, credits, metrics, teaser } = project;
+  const { breakdown, contribution, credits, metrics, teaser } = project;
+  const extraVideo = teaser ?? breakdown;
+  const extraVideoId = teaser ? "case-teaser" : "case-breakdown";
+  const extraVideoTitleId = `${extraVideoId}-title`;
+  const extraVideoTitle = teaser ? (ru ? "Тизер" : "Teaser") : (ru ? "Брейкдаун" : "VFX breakdown");
 
   if (section === "metadata") {
     if (contribution) {
       return (
         <>
-          {teaser && (
+          {extraVideo && (
             <div className="case-media-links">
               <a href={project.heroMedia.src} target="_blank" rel="noreferrer">
-                {ru ? "Полный выпуск на YouTube" : "Full episode on YouTube"}
+                {teaser
+                  ? (ru ? "Полный выпуск на YouTube" : "Full episode on YouTube")
+                  : (ru ? "Клип на YouTube" : "Music video on YouTube")}
                 <ArrowUpRight size={16} aria-hidden="true" />
               </a>
-              <a href="#case-teaser">
-                {ru ? "Тизер" : "Teaser"} <span>{teaser.duration}</span>
+              <a href={`#${extraVideoId}`}>
+                {extraVideoTitle} <span>{extraVideo.duration}</span>
                 <ArrowDown size={16} aria-hidden="true" />
               </a>
             </div>
@@ -115,11 +121,19 @@ export default function ProjectCaseDetails({
           ))}
         </section>
       )}
-      {teaser && (
-        <section id="case-teaser" className="case-teaser" aria-labelledby="case-teaser-title">
-          <h2 id="case-teaser-title">{ru ? "Тизер" : "Teaser"} <span>{teaser.duration}</span></h2>
-          <video controls playsInline preload="none" poster={teaser.poster} aria-labelledby="case-teaser-title">
-            <source src={teaser.src} type="video/mp4" />
+      {extraVideo && (
+        <section id={extraVideoId} className="case-extra-video" aria-labelledby={extraVideoTitleId}>
+          <div className="case-extra-video-heading">
+            <h2 id={extraVideoTitleId}>{extraVideoTitle} <span>{extraVideo.duration}</span></h2>
+            {extraVideo.sourceUrl && (
+              <a href={extraVideo.sourceUrl} target="_blank" rel="noreferrer">
+                {ru ? "Пост в Telegram" : "Telegram post"}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            )}
+          </div>
+          <video controls playsInline preload="none" poster={extraVideo.poster} aria-labelledby={extraVideoTitleId}>
+            <source src={extraVideo.src} type="video/mp4" />
           </video>
         </section>
       )}

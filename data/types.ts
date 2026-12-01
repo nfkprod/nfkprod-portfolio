@@ -20,6 +20,13 @@ export type ProjectCredit = {
   value: string;
 };
 
+type ProjectSupplementalVideo = {
+  src: string;
+  poster: string;
+  duration: string;
+  sourceUrl?: string;
+};
+
 export type ProjectItem = {
   slug: string;
   title: string;
@@ -29,11 +36,8 @@ export type ProjectItem = {
   roles: string[];
   tools: string[];
   heroMedia: ProjectMedia;
-  teaser?: {
-    src: string;
-    poster: string;
-    duration: string;
-  };
+  teaser?: ProjectSupplementalVideo;
+  breakdown?: ProjectSupplementalVideo;
   previewVideo?: ProjectMedia;
   gallery: ProjectMedia[];
   contribution?: string;
