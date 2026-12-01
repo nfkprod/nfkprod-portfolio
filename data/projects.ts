@@ -4,20 +4,25 @@ export const projects: ProjectItem[] = [
   {
     slug: "juicy-couture-racer-worldwide",
     title: "Juicy Couture × Racer Worldwide",
-    summary: "Тизер реалити-шоу о лондонском кастинге на роль лица коллаборации. Работал в команде VFX.",
+    summary: "Десять участниц лондонского кастинга борются за право стать лицом коллекции Juicy Couture × Racer Worldwide.",
     year: "2026",
     tags: ["VFX"],
     roles: ["VFX Artist"],
     tools: [],
     heroMedia: {
       type: "video",
+      src: "https://www.youtube.com/watch?v=5AiQ28WwJzc",
+      poster: "/projects/juicy-racer-cover-london.jpg",
+      alt: "Makeover Show #2 — полный выпуск Juicy Couture × Racer Worldwide"
+    },
+    teaser: {
       src: "/projects/juicy-racer-teaser.mp4",
-      poster: "/projects/juicy-racer-cover.jpg",
-      alt: "Тизер реалити-шоу Juicy Couture × Racer Worldwide"
+      poster: "/projects/juicy-racer-graphics.jpg",
+      duration: "1:44"
     },
     previewVideo: {
       type: "video",
-      src: "/previews/juicy-couture-racer-worldwide.mp4",
+      src: "/previews/juicy-racer-london.mp4",
       alt: "Превью тизера Juicy Couture × Racer Worldwide"
     },
     gallery: [
@@ -25,34 +30,28 @@ export const projects: ProjectItem[] = [
       { type: "image", src: "/projects/juicy-racer-casting.jpg", alt: "Участницы лондонского кастинга" },
       { type: "image", src: "/projects/juicy-racer-graphics.jpg", alt: "Финальная графика с аксессуарами коллаборации" }
     ],
-    challenge: "Представить формат шоу через лондонский кастинг. Из сотен заявок отобрали десять участниц, которым предстояло пройти испытания за право стать лицом коллаборации.",
-    solution: "Работал в VFX-команде под руководством eluonnhea. В тизере документальные кадры кастинга и испытаний сочетаются с 3D и графикой в стилистике Juicy Couture × Racer Worldwide.",
-    result: "Тизер проводит зрителя от очереди на кастинг до конкурсных испытаний и сохраняет интригу вокруг того, кто станет лицом коллаборации.",
+    contribution: "VFX для выпуска и тизера.",
     metrics: [
-      { label: "Формат", value: "Тизер реалити-шоу" },
-      { label: "Хронометраж", value: "1:44" },
+      { label: "Формат", value: "Makeover Show #2" },
+      { label: "Выпуск", value: "28:12" },
       { label: "Локация", value: "Лондон" }
     ],
     credits: [
-      {
-        label: "Direction & Production",
-        value: "Directed by — martinpihlap\nPowered by — xzcuzx.me"
-      },
-      {
-        label: "Visual Effects",
-        value: "Lead VFX Artist — eluonnhea\nVFX — eluonnhea, nfkprod, demaykerr, ihymdoc8, anorexiaplus, balashovv11, prodbykixxy, tensor_666, wrday, SqwizlyGE, otvsnworld, Waila0_0, side2x, opershawty, dorokhin_cg, shawtykout\nClean-up — minusbott, ihymdoc8, xzcuzx.me"
-      },
-      {
-        label: "3D, CGI & Motion",
-        value: "3D Artists — shawtykout, nea_max\nCGI Artist — dorokhin_cg\nMotion Artists — garmonboziya, leontyuk.r, metricases, shawtykout"
-      }
+      { label: "Directed by", value: "martinpihlap" },
+      { label: "Powered by", value: "xzcuzx.me" },
+      { label: "Lead VFX Artist", value: "eluonnhea" },
+      { label: "VFX", value: "eluonnhea, nfkprod, demaykerr, ihymdoc8, anorexiaplus, balashovv11, prodbykixxy, tensor_666, wrday, SqwizlyGE, otvsnworld, Waila0_0, side2x, opershawty, dorokhin_cg, shawtykout" },
+      { label: "Clean-up", value: "minusbott, ihymdoc8, xzcuzx.me" },
+      { label: "3D Artists", value: "shawtykout, nea_max" },
+      { label: "CGI Artist", value: "dorokhin_cg" },
+      { label: "Motion Artists", value: "garmonboziya, leontyuk.r, metricases, shawtykout" }
     ],
     related: ["aarne-villian-pretendent-na-ubiystvo", "prism-energy-ident", "nightline-event-opener"]
   },
   {
     slug: "gorilla-glue-lil-nakur-waka-flocka-flame-mas",
     title: "Gorilla Glue & Lil Nakur feat. Waka Flocka Flame — M.A.S.",
-    summary: "Музыкальный клип, который связывает Москву, Атланту и Санкт-Петербург. Работал над CG в команде постпродакшна.",
+    summary: "Клип Димы Мелроза. Москва · Атланта · Санкт-Петербург.",
     year: "2026",
     tags: ["CGI", "3D"],
     roles: ["CG Generalist"],
@@ -72,37 +71,36 @@ export const projects: ProjectItem[] = [
       { type: "image", src: "/projects/mas-interior.jpg", alt: "Артисты в кадре с наклонённой камерой" },
       { type: "image", src: "/projects/mas-street.jpg", alt: "Артисты у золотистого автомобиля во дворе" }
     ],
-    challenge: "В клипе Dima Melroz уличные и концертные съёмки соседствуют с CG. Графику нужно было встроить в этот монтаж.",
-    solution: "Вошёл в команду постпродакшна как CG generalist и работал над CG для клипа.",
-    result: "В финальном клипе выступления артистов чередуются с кадрами дворов и концерта. Москва, Атланта и Санкт-Петербург звучат в рефрене.",
+    contribution: "CG generalist в команде постпродакшна.",
     metrics: [
       { label: "Формат", value: "Музыкальный клип" },
       { label: "Хронометраж", value: "2:28" }
     ],
     credits: [
-      {
-        label: "Direction & Production",
-        value: "Director & Editor — Dima Melroz\nProducer — Vlad Flurri\nExecutive Producer — Arsen Valiev\nArt Director — Vladislav Andryushchenko"
-      },
-      {
-        label: "Camera, Art & Styling",
-        value: "Cam — Vladislav Zolotarev, Pavel Bogo\n1AC — Ivan Titov\nProduction Designer — Sergey Chayka\nStyle — Vvkaann, Kristina Degtyareva"
-      },
-      {
-        label: "Post-Production",
-        value: "3D — Ilay, Zhannet Bekker\nAI — Anastasia Beshenova\nCompositing — Nikita Sychev, Grigoriy Ignatik\nCG Generalist — Egor Nafikov\nColor — Andrey Provotorov\nTitles — Lösha Ryabikin, Egor Shiryaev, Evgenia Nikonova, Germann Mumber\nOnline Editor — Matvey Levitan"
-      },
-      {
-        label: "Labels & Special Thanks",
-        value: "Labels — Фонтанка Рэкордс × ORGANIKA\nSpecial Thanks — Scholotch"
-      }
+      { label: "Director & Editor", value: "Dima Melroz" },
+      { label: "Producer", value: "Vlad Flurri" },
+      { label: "Executive Producer", value: "Arsen Valiev" },
+      { label: "Art Director", value: "Vladislav Andryushchenko" },
+      { label: "Cam", value: "Vladislav Zolotarev, Pavel Bogo" },
+      { label: "1AC", value: "Ivan Titov" },
+      { label: "Production Designer", value: "Sergey Chayka" },
+      { label: "Style", value: "Vvkaann, Kristina Degtyareva" },
+      { label: "3D", value: "Ilay, Zhannet Bekker" },
+      { label: "AI", value: "Anastasia Beshenova" },
+      { label: "Compositing", value: "Nikita Sychev, Grigoriy Ignatik" },
+      { label: "CG Generalist", value: "Egor Nafikov" },
+      { label: "Color", value: "Andrey Provotorov" },
+      { label: "Titles", value: "Lösha Ryabikin, Egor Shiryaev, Evgenia Nikonova, Germann Mumber" },
+      { label: "Online Editor", value: "Matvey Levitan" },
+      { label: "Labels", value: "Фонтанка Рэкордс × ORGANIKA" },
+      { label: "Special Thanks", value: "Scholotch" }
     ],
     related: ["aarne-villian-pretendent-na-ubiystvo", "prism-energy-ident", "orbit-bank-teaser"]
   },
   {
     slug: "aarne-villian-pretendent-na-ubiystvo",
     title: "Aarne, VILLIAN — Претендент На Убийство",
-    summary: "Клинап, композитинг и работа над AI-шотами для музыкального клипа Aarne и VILLIAN.",
+    summary: "Клип creatorforeal и ЯRCHE, снятый на iPhone.",
     year: "2026",
     tags: ["VFX", "AI"],
     roles: ["Clean-up", "Compositing", "AI Artist"],
@@ -122,30 +120,26 @@ export const projects: ProjectItem[] = [
       { type: "image", src: "/projects/pretendent-corridor.jpg", alt: "Белый коридор с красной дорожкой" },
       { type: "image", src: "/projects/pretendent-night.jpg", alt: "Ночная сцена с горящим автомобилем" }
     ],
-    challenge: "Доработать кадры музыкального клипа на этапе постпродакшна. В монтаже чередуются почти монохромные интерьеры, красные акценты и ночные сцены.",
-    solution: "В команде постпродакшна делал клинап и композитинг, а также работал над AI-шотами.",
-    result: "Готовый клип вышел на официальном канале Aarne 25 ноября 2026 года.",
+    contribution: "Клинап, композитинг и работа над AI-шотами.",
     metrics: [
       { label: "Формат", value: "Музыкальный клип" },
       { label: "Хронометраж", value: "1:59" }
     ],
     credits: [
-      {
-        label: "Direction & Production",
-        value: "Direction & Edit — creatorforeal, ЯRCHE\nPowered by — xzcuzx.me\nCreative — inga_chelsea\nCreative Producer — mijfp\nExecutive Producer — Masha Zubkova"
-      },
-      {
-        label: "Camera, Art & Color",
-        value: "DoP — creatorforeal, ЯRCHE, Belousov Aleksandr, Kirill Kiryanov\nProduction Designer — Sanya Levanovich\nColor — Andrey Provotorov"
-      },
-      {
-        label: "Post-Production",
-        value: "Post-Production Producer & Head of CG — xzcuzx.me\nLead CG Artist — Denis Pšenitšnikov\nCleanup & Compositing — Denis Pšenitšnikov, Egor Nafikov, Evan Coric, Dmitrii Makarychev, Daniil Filkov, Nikita Vashurin, Andrey Ponomarev, Leonardo Baudinelli, Iliya Kvasov, Maxim Pyatakov, Rodion Kremin, Georgy Bobrinev, xzcuzx.me\nCG Artist — Dorokhin Daniil"
-      },
-      {
-        label: "AI",
-        value: "AI VFX — Maxim Frolov\nAI Artists — Ruslan Leontyuk, Denis Pšenitšnikov, Egor Nafikov, Vladislav Dalidovich, Evan Coric, Vladislav Andryushchenko, Taras Ovdienko"
-      }
+      { label: "Direction & Edit", value: "creatorforeal, ЯRCHE" },
+      { label: "Powered by", value: "xzcuzx.me" },
+      { label: "Creative", value: "inga_chelsea" },
+      { label: "Creative Producer", value: "mijfp" },
+      { label: "Executive Producer", value: "Masha Zubkova" },
+      { label: "DoP", value: "creatorforeal, ЯRCHE, Belousov Aleksandr, Kirill Kiryanov" },
+      { label: "Production Designer", value: "Sanya Levanovich" },
+      { label: "Color", value: "Andrey Provotorov" },
+      { label: "Post-Production Producer & Head of CG", value: "xzcuzx.me" },
+      { label: "Lead CG Artist", value: "Denis Pšenitšnikov" },
+      { label: "Cleanup & Compositing", value: "Denis Pšenitšnikov, Egor Nafikov, Evan Coric, Dmitrii Makarychev, Daniil Filkov, Nikita Vashurin, Andrey Ponomarev, Leonardo Baudinelli, Iliya Kvasov, Maxim Pyatakov, Rodion Kremin, Georgy Bobrinev, xzcuzx.me" },
+      { label: "CG Artist", value: "Dorokhin Daniil" },
+      { label: "AI VFX", value: "Maxim Frolov" },
+      { label: "AI Artists", value: "Ruslan Leontyuk, Denis Pšenitšnikov, Egor Nafikov, Vladislav Dalidovich, Evan Coric, Vladislav Andryushchenko, Taras Ovdienko" }
     ],
     related: ["gorilla-glue-lil-nakur-waka-flocka-flame-mas", "prism-energy-ident", "orbit-bank-teaser"]
   },

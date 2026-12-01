@@ -70,14 +70,6 @@ function toEmbedVideoUrl(src: string) {
   return src;
 }
 
-function formatTools(tools: string[]) {
-  if (tools.length <= 3) {
-    return tools.join(", ");
-  }
-
-  return `${tools.slice(0, 3).join(", ")}\n${tools.slice(3).join(", ")}`;
-}
-
 function getMediaFrameClass(
   media: ProjectMedia,
   area: "hero" | "gallery",
@@ -151,6 +143,7 @@ export default function ProjectCasePage({
                   watchUrl={project.heroMedia.src}
                   poster={project.heroMedia.poster}
                   title={project.heroMedia.alt}
+                  actionLabel={project.teaser ? "Смотреть выпуск" : undefined}
                   locale="ru"
                 />
               ) : (
@@ -179,35 +172,11 @@ export default function ProjectCasePage({
           </div>
         </CaseStage>
         <div className="case-metadata"><ScrollReveal>
-          <ProjectCaseDetails
-            roles={project.roles}
-            toolsText={formatTools(project.tools)}
-            tags={project.tags}
-            challenge={project.challenge}
-            solution={project.solution}
-            result={project.result}
-            metrics={project.metrics}
-            credits={project.credits}
-            showContent={false}
-            locale="ru"
-          />
+          <ProjectCaseDetails project={project} section="metadata" locale="ru" />
         </ScrollReveal></div>
       </section>
 
-      <div className="case-copy">
-        <ProjectCaseDetails
-          roles={project.roles}
-          toolsText={formatTools(project.tools)}
-          tags={project.tags}
-          challenge={project.challenge}
-          solution={project.solution}
-          result={project.result}
-          metrics={project.metrics}
-          credits={project.credits}
-          showMeta={false}
-          locale="ru"
-        />
-      </div>
+      <ProjectCaseDetails project={project} section="details" locale="ru" />
 
       {project.gallery.length ? (
         <section className="case-gallery">

@@ -9,6 +9,7 @@ type DeferredVideoEmbedProps = {
   watchUrl: string;
   poster?: string;
   title: string;
+  actionLabel?: string;
   locale?: Locale;
 };
 
@@ -23,6 +24,7 @@ export default function DeferredVideoEmbed({
   watchUrl,
   poster,
   title,
+  actionLabel,
   locale = "ru",
 }: DeferredVideoEmbedProps) {
   const [active, setActive] = useState(false);
@@ -46,7 +48,7 @@ export default function DeferredVideoEmbed({
           )}
           <span className="deferred-video-action">
             <span className="deferred-video-play" aria-hidden="true"><Play size={20} strokeWidth={1.5} fill="currentColor" /></span>
-            <span>{ru ? "Смотреть видео" : "Watch video"}</span>
+            <span>{actionLabel ?? (ru ? "Смотреть видео" : "Watch video")}</span>
           </span>
         </button>
       ) : (

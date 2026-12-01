@@ -11,13 +11,29 @@ const selectedOrder = [
   "aurora-launch-system",
 ];
 
-export function curateProjects(projects: ProjectItem[]) {
-  const selected = selectedOrder.flatMap((slug) => {
+const homeOrder = [
+  "gorilla-glue-lil-nakur-waka-flocka-flame-mas",
+  "seville-artik-asti-fashion-cgi",
+  "juicy-couture-racer-worldwide",
+  "axiom-brand-film",
+  "aarne-villian-pretendent-na-ubiystvo",
+  "prism-energy-ident",
+];
+
+function projectsInOrder(projects: ProjectItem[], slugs: string[]) {
+  return slugs.flatMap((slug) => {
     const project = projects.find((item) => item.slug === slug);
     return project ? [project] : [];
   });
+}
+
+export function getHomeFeaturedProjects(projects: ProjectItem[]) {
+  return projectsInOrder(projects, homeOrder);
+}
+
+export function curateProjects(projects: ProjectItem[]) {
   return [
-    ...selected,
+    ...projectsInOrder(projects, selectedOrder),
     ...projects.filter((item) => !selectedOrder.includes(item.slug)),
   ];
 }

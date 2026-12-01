@@ -9,7 +9,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import RevealHeading from "@/components/RevealHeading";
 import SmoothScroll from "@/components/SmoothScroll";
 import SceneSurface from "@/components/SceneSurface";
-import { curateProjects } from "@/lib/curation";
+import { getHomeFeaturedProjects } from "@/lib/curation";
 import { withLocalePath, type Locale } from "@/lib/i18n";
 import type { ProjectItem } from "@/data/types";
 
@@ -44,7 +44,7 @@ export default function HomePageContent({
   locale: Locale;
 }) {
   const ru = locale === "ru";
-  const selected = curateProjects(projects).slice(0, 6);
+  const selected = getHomeFeaturedProjects(projects);
   return (
     <main className="home-page">
       <SmoothScroll />

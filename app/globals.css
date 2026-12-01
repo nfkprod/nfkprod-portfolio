@@ -1367,6 +1367,97 @@ form [role="status"] {
 .case-copy {
   margin-top: clamp(64px, 8vw, 120px);
 }
+.case-copy.case-copy--compact {
+  margin-top: clamp(28px, 4vw, 56px);
+}
+.case-media-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 20px;
+}
+.case-media-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  font-size: 13px;
+  text-underline-offset: 4px;
+}
+.case-media-links a:hover {
+  text-decoration: underline;
+}
+.case-media-links span,
+.case-teaser h2 span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+.case-contribution {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+  align-items: start;
+  gap: 18px clamp(32px, 7vw, 100px);
+  max-width: 1040px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.case-contribution h2 {
+  margin: 0 0 6px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.case-contribution p {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 26px);
+  line-height: 1.35;
+}
+.case-contribution .case-metrics {
+  margin: 0;
+}
+.case-contribution .case-metrics > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.case-teaser,
+.case-credits {
+  max-width: 1040px;
+}
+.case-teaser {
+  margin-bottom: clamp(30px, 5vw, 64px);
+  scroll-margin-top: 90px;
+}
+.case-teaser h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.case-teaser video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #111;
+}
+.case-credits h2 {
+  margin-bottom: 14px;
+}
+.case-credit-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) minmax(0, 3fr);
+  gap: 4px 24px;
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.case-credit-row dt {
+  color: var(--text-muted);
+}
+.case-credit-row dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
 .case-story-step {
   display: grid;
   grid-template-columns: 1fr 1.8fr;
@@ -1438,6 +1529,14 @@ form [role="status"] {
   margin-top: clamp(72px, 10vw, 160px);
 }
 @media (max-width: 700px) {
+  .case-contribution,
+  .case-credit-row {
+    grid-template-columns: 1fr;
+  }
+  .case-contribution .case-metrics > div:first-child {
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+  }
   .case-story-step {
     grid-template-columns: 1fr;
     gap: 22px;

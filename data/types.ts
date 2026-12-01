@@ -29,11 +29,17 @@ export type ProjectItem = {
   roles: string[];
   tools: string[];
   heroMedia: ProjectMedia;
+  teaser?: {
+    src: string;
+    poster: string;
+    duration: string;
+  };
   previewVideo?: ProjectMedia;
   gallery: ProjectMedia[];
-  challenge: string;
-  solution: string;
-  result: string;
+  contribution?: string;
+  challenge?: string;
+  solution?: string;
+  result?: string;
   metrics: ProjectMetric[];
   credits?: ProjectCredit[];
   related: string[];

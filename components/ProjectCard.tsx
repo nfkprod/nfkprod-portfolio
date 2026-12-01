@@ -66,7 +66,7 @@ export default function ProjectCard({
     "prism-energy-ident": ["BUSHIDO ZHO × Aarne", "Slim Shady / VFX"],
     "juicy-couture-racer-worldwide": [
       "Juicy Couture × Racer Worldwide",
-      locale === "ru" ? "Тизер реалити-шоу / VFX" : "Reality show teaser / VFX",
+      "Makeover Show #2 / VFX",
     ],
     "gorilla-glue-lil-nakur-waka-flocka-flame-mas": [
       "M.A.S.",
