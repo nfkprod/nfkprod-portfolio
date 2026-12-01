@@ -64,6 +64,18 @@ export default function ProjectCard({
     "helio-product-loop": ["HEARTZ 2.0", "Brand visual"],
     "gridos-platform-film": [locale === "ru" ? "МТС × OZON" : "MTS × OZON", locale === "ru" ? "Три кота / Рекламные ролики" : "Three Cats / Campaign films"],
     "prism-energy-ident": ["BUSHIDO ZHO × Aarne", "Slim Shady / VFX"],
+    "juicy-couture-racer-worldwide": [
+      "Juicy Couture × Racer Worldwide",
+      locale === "ru" ? "Тизер реалити-шоу / VFX" : "Reality show teaser / VFX",
+    ],
+    "gorilla-glue-lil-nakur-waka-flocka-flame-mas": [
+      "M.A.S.",
+      "Gorilla Glue & Lil Nakur feat. Waka Flocka Flame",
+    ],
+    "aarne-villian-pretendent-na-ubiystvo": [
+      "Aarne × VILLIAN",
+      "Претендент На Убийство / VFX & AI",
+    ],
     "vanta-cgi-opener": [
       "Comedy Club",
       locale === "ru" ? "Новогодний выпуск" : "New Year special",

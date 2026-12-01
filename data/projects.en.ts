@@ -18,6 +18,47 @@ type ProjectTranslation = {
 };
 
 const translations: Record<string, ProjectTranslation> = {
+  "juicy-couture-racer-worldwide": {
+    summary: "A reality show teaser about the London casting to find the face of the collaboration. I worked on the VFX team.",
+    challenge: "Introduce the show through its London casting. From hundreds of applications, ten contestants were selected to compete to become the face of the collaboration.",
+    solution: "I worked on the VFX team led by eluonnhea. The teaser combines footage from the casting and challenges with 3D and graphics styled for Juicy Couture × Racer Worldwide.",
+    result: "The teaser follows the contestants from the casting queue to the challenges, leaving one question open. Which of the ten contestants will become the face of the collaboration?",
+    metrics: [
+      { label: "Format", value: "Reality show teaser" },
+      { label: "Runtime", value: "1:44" },
+      { label: "Location", value: "London" }
+    ],
+    heroAlt: "Juicy Couture × Racer Worldwide reality show teaser",
+    galleryAlts: [
+      "Pink plane over London in the opening shot",
+      "Contestants at the London casting",
+      "Closing graphics featuring accessories from the collaboration"
+    ]
+  },
+  "gorilla-glue-lil-nakur-waka-flocka-flame-mas": {
+    summary: "A music video connecting Moscow, Atlanta and Saint Petersburg. I worked on CG as part of the post-production team.",
+    challenge: "Dima Melroz’s video combines street and live performance footage with CG. The graphics had to fit into that edit.",
+    solution: "I joined the post-production team as a CG generalist and worked on CG for the video.",
+    result: "The final edit cuts between artist performances, street scenes and live footage. Moscow, Atlanta and Saint Petersburg run through the hook.",
+    metrics: [
+      { label: "Format", value: "Music video" },
+      { label: "Runtime", value: "2:28" }
+    ],
+    heroAlt: "M.A.S. official music video",
+    galleryAlts: ["The artists in a tilted interior shot", "The artists by a gold car in a courtyard"]
+  },
+  "aarne-villian-pretendent-na-ubiystvo": {
+    summary: "Clean-up, compositing and AI shot work for the Aarne and VILLIAN music video.",
+    challenge: "Refine shots during post-production. The edit moves between near-monochrome interiors, red accents and nighttime scenes.",
+    solution: "I handled clean-up and compositing and worked on AI shots as part of the post-production team.",
+    result: "The finished video premiered on Aarne’s official channel on November 25, 2026.",
+    metrics: [
+      { label: "Format", value: "Music video" },
+      { label: "Runtime", value: "1:59" }
+    ],
+    heroAlt: "Aarne and VILLIAN official music video",
+    galleryAlts: ["White corridor with a red carpet", "A burning car at night"]
+  },
   "iceman-teaser-drake-concept-work": {
     title: "ICEMAN TEASER for DRAKE (CONCEPT WORK)",
     summary: "An AI concept teaser in a cold visual style for Drake's upcoming album ICEMAN.",

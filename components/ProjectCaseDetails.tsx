@@ -44,10 +44,12 @@ export default function ProjectCaseDetails({
             <p className="case-meta-label">{ru ? "Роль" : "Roles"}</p>
             <p className="case-meta-value">{roles.join(", ")}</p>
           </article>
-          <article className="glass-chip p-4">
-            <p className="case-meta-label">{ru ? "Инструменты" : "Tools"}</p>
-            <p className="case-meta-value whitespace-pre-line">{toolsText}</p>
-          </article>
+          {toolsText && (
+            <article className="glass-chip p-4">
+              <p className="case-meta-label">{ru ? "Инструменты" : "Tools"}</p>
+              <p className="case-meta-value whitespace-pre-line">{toolsText}</p>
+            </article>
+          )}
           <article className="glass-chip p-4">
             <p className="case-meta-label">
               {ru ? "Направления" : "Disciplines"}

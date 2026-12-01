@@ -2,6 +2,154 @@
 
 export const projects: ProjectItem[] = [
   {
+    slug: "juicy-couture-racer-worldwide",
+    title: "Juicy Couture × Racer Worldwide",
+    summary: "Тизер реалити-шоу о лондонском кастинге на роль лица коллаборации. Работал в команде VFX.",
+    year: "2026",
+    tags: ["VFX"],
+    roles: ["VFX Artist"],
+    tools: [],
+    heroMedia: {
+      type: "video",
+      src: "/projects/juicy-racer-teaser.mp4",
+      poster: "/projects/juicy-racer-cover.jpg",
+      alt: "Тизер реалити-шоу Juicy Couture × Racer Worldwide"
+    },
+    previewVideo: {
+      type: "video",
+      src: "/previews/juicy-couture-racer-worldwide.mp4",
+      alt: "Превью тизера Juicy Couture × Racer Worldwide"
+    },
+    gallery: [
+      { type: "image", src: "/projects/juicy-racer-london.jpg", alt: "Розовый самолёт над Лондоном в открывающем кадре" },
+      { type: "image", src: "/projects/juicy-racer-casting.jpg", alt: "Участницы лондонского кастинга" },
+      { type: "image", src: "/projects/juicy-racer-graphics.jpg", alt: "Финальная графика с аксессуарами коллаборации" }
+    ],
+    challenge: "Представить формат шоу через лондонский кастинг. Из сотен заявок отобрали десять участниц, которым предстояло пройти испытания за право стать лицом коллаборации.",
+    solution: "Работал в VFX-команде под руководством eluonnhea. В тизере документальные кадры кастинга и испытаний сочетаются с 3D и графикой в стилистике Juicy Couture × Racer Worldwide.",
+    result: "Тизер проводит зрителя от очереди на кастинг до конкурсных испытаний и сохраняет интригу вокруг того, кто станет лицом коллаборации.",
+    metrics: [
+      { label: "Формат", value: "Тизер реалити-шоу" },
+      { label: "Хронометраж", value: "1:44" },
+      { label: "Локация", value: "Лондон" }
+    ],
+    credits: [
+      {
+        label: "Direction & Production",
+        value: "Directed by — martinpihlap\nPowered by — xzcuzx.me"
+      },
+      {
+        label: "Visual Effects",
+        value: "Lead VFX Artist — eluonnhea\nVFX — eluonnhea, nfkprod, demaykerr, ihymdoc8, anorexiaplus, balashovv11, prodbykixxy, tensor_666, wrday, SqwizlyGE, otvsnworld, Waila0_0, side2x, opershawty, dorokhin_cg, shawtykout\nClean-up — minusbott, ihymdoc8, xzcuzx.me"
+      },
+      {
+        label: "3D, CGI & Motion",
+        value: "3D Artists — shawtykout, nea_max\nCGI Artist — dorokhin_cg\nMotion Artists — garmonboziya, leontyuk.r, metricases, shawtykout"
+      }
+    ],
+    related: ["aarne-villian-pretendent-na-ubiystvo", "prism-energy-ident", "nightline-event-opener"]
+  },
+  {
+    slug: "gorilla-glue-lil-nakur-waka-flocka-flame-mas",
+    title: "Gorilla Glue & Lil Nakur feat. Waka Flocka Flame — M.A.S.",
+    summary: "Музыкальный клип, который связывает Москву, Атланту и Санкт-Петербург. Работал над CG в команде постпродакшна.",
+    year: "2026",
+    tags: ["CGI", "3D"],
+    roles: ["CG Generalist"],
+    tools: [],
+    heroMedia: {
+      type: "video",
+      src: "https://www.youtube.com/watch?v=WkcP_uC8FU8",
+      poster: "/projects/mas-cover.jpg",
+      alt: "Официальный клип M.A.S."
+    },
+    previewVideo: {
+      type: "video",
+      src: "/previews/gorilla-glue-lil-nakur-waka-flocka-flame-mas.mp4",
+      alt: "Превью клипа M.A.S."
+    },
+    gallery: [
+      { type: "image", src: "/projects/mas-interior.jpg", alt: "Артисты в кадре с наклонённой камерой" },
+      { type: "image", src: "/projects/mas-street.jpg", alt: "Артисты у золотистого автомобиля во дворе" }
+    ],
+    challenge: "В клипе Dima Melroz уличные и концертные съёмки соседствуют с CG. Графику нужно было встроить в этот монтаж.",
+    solution: "Вошёл в команду постпродакшна как CG generalist и работал над CG для клипа.",
+    result: "В финальном клипе выступления артистов чередуются с кадрами дворов и концерта. Москва, Атланта и Санкт-Петербург звучат в рефрене.",
+    metrics: [
+      { label: "Формат", value: "Музыкальный клип" },
+      { label: "Хронометраж", value: "2:28" }
+    ],
+    credits: [
+      {
+        label: "Direction & Production",
+        value: "Director & Editor — Dima Melroz\nProducer — Vlad Flurri\nExecutive Producer — Arsen Valiev\nArt Director — Vladislav Andryushchenko"
+      },
+      {
+        label: "Camera, Art & Styling",
+        value: "Cam — Vladislav Zolotarev, Pavel Bogo\n1AC — Ivan Titov\nProduction Designer — Sergey Chayka\nStyle — Vvkaann, Kristina Degtyareva"
+      },
+      {
+        label: "Post-Production",
+        value: "3D — Ilay, Zhannet Bekker\nAI — Anastasia Beshenova\nCompositing — Nikita Sychev, Grigoriy Ignatik\nCG Generalist — Egor Nafikov\nColor — Andrey Provotorov\nTitles — Lösha Ryabikin, Egor Shiryaev, Evgenia Nikonova, Germann Mumber\nOnline Editor — Matvey Levitan"
+      },
+      {
+        label: "Labels & Special Thanks",
+        value: "Labels — Фонтанка Рэкордс × ORGANIKA\nSpecial Thanks — Scholotch"
+      }
+    ],
+    related: ["aarne-villian-pretendent-na-ubiystvo", "prism-energy-ident", "orbit-bank-teaser"]
+  },
+  {
+    slug: "aarne-villian-pretendent-na-ubiystvo",
+    title: "Aarne, VILLIAN — Претендент На Убийство",
+    summary: "Клинап, композитинг и работа над AI-шотами для музыкального клипа Aarne и VILLIAN.",
+    year: "2026",
+    tags: ["VFX", "AI"],
+    roles: ["Clean-up", "Compositing", "AI Artist"],
+    tools: [],
+    heroMedia: {
+      type: "video",
+      src: "https://www.youtube.com/watch?v=J15j6ghgEHg",
+      poster: "/projects/pretendent-cover.jpg",
+      alt: "Официальный клип «Претендент На Убийство»"
+    },
+    previewVideo: {
+      type: "video",
+      src: "/previews/aarne-villian-pretendent-na-ubiystvo.mp4",
+      alt: "Превью клипа «Претендент На Убийство»"
+    },
+    gallery: [
+      { type: "image", src: "/projects/pretendent-corridor.jpg", alt: "Белый коридор с красной дорожкой" },
+      { type: "image", src: "/projects/pretendent-night.jpg", alt: "Ночная сцена с горящим автомобилем" }
+    ],
+    challenge: "Доработать кадры музыкального клипа на этапе постпродакшна. В монтаже чередуются почти монохромные интерьеры, красные акценты и ночные сцены.",
+    solution: "В команде постпродакшна делал клинап и композитинг, а также работал над AI-шотами.",
+    result: "Готовый клип вышел на официальном канале Aarne 25 ноября 2026 года.",
+    metrics: [
+      { label: "Формат", value: "Музыкальный клип" },
+      { label: "Хронометраж", value: "1:59" }
+    ],
+    credits: [
+      {
+        label: "Direction & Production",
+        value: "Direction & Edit — creatorforeal, ЯRCHE\nPowered by — xzcuzx.me\nCreative — inga_chelsea\nCreative Producer — mijfp\nExecutive Producer — Masha Zubkova"
+      },
+      {
+        label: "Camera, Art & Color",
+        value: "DoP — creatorforeal, ЯRCHE, Belousov Aleksandr, Kirill Kiryanov\nProduction Designer — Sanya Levanovich\nColor — Andrey Provotorov"
+      },
+      {
+        label: "Post-Production",
+        value: "Post-Production Producer & Head of CG — xzcuzx.me\nLead CG Artist — Denis Pšenitšnikov\nCleanup & Compositing — Denis Pšenitšnikov, Egor Nafikov, Evan Coric, Dmitrii Makarychev, Daniil Filkov, Nikita Vashurin, Andrey Ponomarev, Leonardo Baudinelli, Iliya Kvasov, Maxim Pyatakov, Rodion Kremin, Georgy Bobrinev, xzcuzx.me\nCG Artist — Dorokhin Daniil"
+      },
+      {
+        label: "AI",
+        value: "AI VFX — Maxim Frolov\nAI Artists — Ruslan Leontyuk, Denis Pšenitšnikov, Egor Nafikov, Vladislav Dalidovich, Evan Coric, Vladislav Andryushchenko, Taras Ovdienko"
+      }
+    ],
+    related: ["gorilla-glue-lil-nakur-waka-flocka-flame-mas", "prism-energy-ident", "orbit-bank-teaser"]
+  },
+  {
     slug: "iceman-teaser-drake-concept-work",
     title: "ICEMAN TEASER for DRAKE (CONCEPT WORK)",
     summary: "AI-концепт тизера в холодной стилистике к грядущему альбому Drake ICEMAN.",
